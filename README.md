@@ -2,6 +2,8 @@
 
 Purble Place is one of the classic games that came with Windows Vista and Windows 7. It has three small games in one purple town.
 
+Read the full guide page: https://harrydev104.github.io/purble-place-classic-game-guide/
+
 ## Purble Pairs
 A memory card game. Flip the cards, remember the pictures and match every pair.
 
